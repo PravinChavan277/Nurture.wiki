@@ -1,3 +1,3 @@
 Welcome to the Nurture wiki!
 
-[Domain Data Model]
+[[Domain Data Model]]
