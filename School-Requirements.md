@@ -1,0 +1,2 @@
+1. A possibility for the class teacher to give points for good behavior in the school.
+2. It shall be possible for the teacher to publish the homework for each subject to nurture and this homework should automatically be part of the tasks list for the kid.
