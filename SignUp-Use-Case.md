@@ -8,7 +8,9 @@ Actor: Parent Actions:
 * * * Option to create family members
 * * * Option to select the logo for family
 * * * Option to select the apps 
+
 Next Steps:
+
 * Parent creates family members
 * Parent selects a log for family
 * Parent selects Tasks App
