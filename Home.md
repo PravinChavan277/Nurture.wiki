@@ -1,5 +1,6 @@
 Welcome to the Nurture wiki!
 
-[[Domain Data Model]]
-[[Requirements]]
-[[Use Cases]]
+* [[Domain Data Model]]
+* [[Requirements]]
+* [[Use Cases]]
+* [[Design]]
