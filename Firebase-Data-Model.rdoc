@@ -1,0 +1,29 @@
+User{
+  uid,
+  email,
+  password,
+  familyMembers{
+     familyMember{
+          name,
+          petname,
+          role : 'admin', 'parent', 'kid'
+          sex : 'boy', 'girl'
+          isParent: 'yes', 'no'
+          image,
+          tasks{
+              task{
+                  name,
+                  image,
+                  points,
+                  from,
+                  to,
+                  days: {monday, tuesday, wednesday, thursday, friday, saturday}
+                  dailyTracker{
+                     date,
+                     status
+                  }
+              }
+          } 
+     }
+  }
+}
